@@ -1,17 +1,18 @@
 # Development Environment 
 
 ## Environment Setup
-### Java V7
+### Java 
 KillrWeather requires Java 7 or higher. Please at least have the latest version of Java 7.
 * [Installing on OSX](http://www.java.com/en/download/help/mac_install.xml)
 * [Installing on Linux](http://www.java.com/en/download/help/linux_x64_install.xml)
 * [Installing on Windows](http://www.java.com/en/download/help/windows_manual_download.xml#download)
 
-### Scala V2.10.x
+### Scala 
+We will use version 2.10.x
 * [Installing Scala](http://www.scala-lang.org/download/install.html)
 
 ### SBT: Scala Build Tool  
-We will be building and running with SBT
+We will be building and running with SBT 0.13.6
 * [Download SBT V0.13.6](http://www.scala-sbt.org/download.html)  
 * [Installing SBT manually](http://www.scala-sbt.org/0.13/tutorial/Manual-Installation.html)
 * [Installing SBT on Mac](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Mac.html) (I recommend the manual install)
@@ -20,8 +21,8 @@ We will be building and running with SBT
 
 Extra: [SBT Docs](http://www.scala-sbt.org/0.13/docs/index.html)
 
-### Apache Cassandra V2.1
-All you should have to do is download and open the tar.
+### Apache Cassandra  
+All you should have to do is download Cassandra 2.1 and open the tar.
 * [Download Apache Cassandra 2.1.0](http://cassandra.apache.org/download/)
 * Add CASSANDRA_HOME: Many ways to do this. A simple method is to open (or create if you don't have one) ~/.bash_profile and add a Cassandra env to your path $CASSANDRA_HOME/bin
 
