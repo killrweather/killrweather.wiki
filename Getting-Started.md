@@ -8,7 +8,7 @@ Once you have your [development environment setup](Environment-Prerequisites):
     `sbt compile`
  
 ### Data Setup
-Start your local Cassandra node. At the command line, cd to the /data directory.
+Start your local Cassandra node. At the command line, cd to the /killrweather/data directory.
 
     host:data helena$ cqlsh
     Connected to Test Cluster at 127.0.0.1:9042. 
