@@ -4,9 +4,10 @@
 KillrWeather is so far only written in [Scala](http://www.scala-lang.org). It uses [SBT](http://www.scala-sbt.org) to build, similar to the [Spark Cassandra Connector](https://github.com/datastax/spark-cassandra-connector), which is used as a primary dependency for easy integration of Spark and Cassandra in a Scala or Java application. 
  
 ## Clone the repo and build the code
-Once you have  
-    `git clone https://github.com/helena/spark-cassandra-blueprints.git`
-    `cd spark-cassandra-blueprints`
+Once you have your [development environment setup](Environment-Prerequisites): 
+ 
+    `git clone https://github.com/killrweather/killrweather.git`
+    `cd killrweather`
     `sbt compile`
 
 Follow the instructions to set up the timeseries WeatherCenter schema for Cassandra
@@ -14,8 +15,7 @@ on [/spark-cassandra-timeseries/README.md](/spark-cassandra-timeseries/README.md
 
 If all went well, you're G2G!
 
-Note: In Production you would use the `NetworkTopologyStrategy` and a mimimum replication factor of 3.
-[NetworkTopologyStrategy](http://www.datastax.com/documentation/cassandra/2.0/cassandra/architecture/architectureDataDistributeReplication_c.html)
+ 
 
 ## Data Setup
 Start your local Cassandra node. At the command line, cd to the /data directory.
@@ -54,9 +54,10 @@ Sweet!
 If you ever want to clear everything out and start fresh just:
     cqlsh> drop keyspace isd_weather_data;
     
-* [Starting cqlsh](http://www.datastax.com/documentation/cql/3.1/cql/cql_using/useStartingCqlshTOC.html)
-* [Basic cqlsh commands](http://www.datastax.com/documentation/cql/3.1/cql/cql_reference/cqlshCommandsTOC.html)
- 
+
+Note: In Production you would use the `NetworkTopologyStrategy` and a mimimum replication factor of 3.
+[NetworkTopologyStrategy](http://www.datastax.com/documentation/cassandra/2.0/cassandra/architecture/architectureDataDistributeReplication_c.html)
+
 # Extra Stuff
 ## Adding The Spark Cassandra Connector To Your Projects
 The only dependency required is:
@@ -65,4 +66,3 @@ The only dependency required is:
 
 and possibly slf4j. The others in [KillrWeatherBuild.scala](https://github.com/killrweather/killrweather/blob/master/project/KillrWeatherBuild.scala) 
 are there for other non Spark (core and streaming) and Cassandra code.
-
