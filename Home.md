@@ -4,5 +4,5 @@ KillrWeather is about how to easily leverage and integrate ([Apache  Spark](http
 [Getting Started](Getting Started) | [Data Model](Data Model) | [The Code](The Code - KillrWeather App)
 
 ## Language & Build
-KillrWeather is written in [Scala](http://www.scala-lang.org). It uses [SBT](http://www.scala-sbt.org) to build, similar to the [Spark Cassandra Connector](https://github.com/datastax/spark-cassandra-connector), which is used as a primary dependency for easy integration of Spark and Cassandra in a Scala or Java application. We may add modules or other apps written in other languages.
+KillrWeather is written in [Scala](http://www.scala-lang.org). It uses [SBT](http://www.scala-sbt.org) to build, similar to the [Spark Cassandra Connector](https://github.com/datastax/spark-cassandra-connector), which is used as a primary dependency for easy integration of Spark and Cassandra in a Scala or Java application. We may add modules or other apps written in other languages in the future.
  
