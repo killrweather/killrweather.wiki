@@ -1,5 +1,6 @@
-# Development Environment
-## Setup
+# Development Environment 
+
+## Environment Setup
 ### Java V7
 KillrWeather requires Java 7 or higher. Please at least have the latest version of Java 7.
 * [Installing on OSX](http://www.java.com/en/download/help/mac_install.xml)
@@ -9,12 +10,16 @@ KillrWeather requires Java 7 or higher. Please at least have the latest version 
 ### Scala V2.10.x
 * [Installing Scala](http://www.scala-lang.org/download/install.html)
 
-### SBT V0.13.6
+### SBT: Scala Build Tool  
+We will be building and running with SBT
+* [Download SBT V0.13.6](http://www.scala-sbt.org/download.html)  
 * [Installing SBT manually](http://www.scala-sbt.org/0.13/tutorial/Manual-Installation.html)
 * [Installing SBT on Mac](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Mac.html) (I recommend the manual install)
 * [Installing SBT on Windows](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Windows.html)
 * [Installing SBT on Linux](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Linux.html)
- 
+
+Extra: [SBT Docs](http://www.scala-sbt.org/0.13/docs/index.html)
+
 ### Apache Cassandra V2.1
 All you should have to do is download and open the tar.
 * [Download Apache Cassandra 2.1.0](http://cassandra.apache.org/download/)
@@ -26,14 +31,6 @@ All you should have to do is download and open the tar.
 * Start Cassandra 
 
     `sudo ./apache-cassandra-2.1.0/bin/cassandra`
-
-Follow the instructions to set up the timeseries WeatherCenter schema for Cassandra
-on [/spark-cassandra-timeseries/README.md](/spark-cassandra-timeseries/README.md)
-
-If all went well, you're G2G!
-
-Note: In Production you would use the `NetworkTopologyStrategy` and a mimimum replication factor of 3.
-[NetworkTopologyStrategy](http://www.datastax.com/documentation/cassandra/2.0/cassandra/architecture/architectureDataDistributeReplication_c.html)
 
 **Other Resources**
 * [Installing Cassandra Locally](https://wiki.apache.org/cassandra/GettingStarted)
@@ -80,3 +77,6 @@ If you ever want to clear everything out and start fresh just:
     
 * [Starting cqlsh](http://www.datastax.com/documentation/cql/3.1/cql/cql_using/useStartingCqlshTOC.html)
 * [Basic cqlsh commands](http://www.datastax.com/documentation/cql/3.1/cql/cql_reference/cqlshCommandsTOC.html)
+
+### Apache Kafka
+We will be using the Embedded Kafka server from the Spark Cassandra Connector's `embedded` artifact. No setup required, everything is handled in runtime.
