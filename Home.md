@@ -1,5 +1,5 @@
 # Welcome to the [KillrWeather](http://killrweather.com)!
-KillrWeather is about how to easily integrate Team Apache ([Spark](http://spark.apache.org), [Cassandra](http://cassandra.apache.org), and [Kafka](http://kafka.apache.org)) for streaming and batch computations on **time series data**.
+KillrWeather is about how to easily leverage and integrate Team Apache ([Spark](http://spark.apache.org), [Cassandra](http://cassandra.apache.org), and [Kafka](http://kafka.apache.org)) for streaming and batch computations on **time series data**.
 
 [Getting Started](Getting Started) | [Data Model](Data Model) | [The Code](The Code - KillrWeather App)
 
