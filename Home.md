@@ -1,6 +1,6 @@
 # Welcome to the [KillrWeather](http://killrweather.com)!
 
 ## TOC
-* Environment Setup
+* Getting Started
 * Data Model
 * [Layout Of The KillrWeather App](Layout Of The KillrWeather App)
