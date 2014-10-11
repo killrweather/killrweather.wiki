@@ -1,22 +1,43 @@
 # Development Environment
-## Scala
-### Linux / OSX
-TODO
-### Windows
-TODO
+## Setup
+### Java V7
+KillrWeather requires Java 7 or higher. Please at least have the latest version of Java 7.
+* [Installing on OSX](http://www.java.com/en/download/help/mac_install.xml)
+* [Installing on Linux](http://www.java.com/en/download/help/linux_x64_install.xml)
+* [Installing on Windows](http://www.java.com/en/download/help/windows_manual_download.xml#download)
 
-## SBT
-### Linux / OSX
-TODO
-### Windows
-TODO
+### Scala V2.10.x
+* [Installing Scala](http://www.scala-lang.org/download/install.html)
 
-## Cassandra
-### Linux / OSX
-TODO
-### Windows
-TODO
+### SBT V0.13.6
+* [Installing SBT manually](http://www.scala-sbt.org/0.13/tutorial/Manual-Installation.html)
+* [Installing SBT on Mac](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Mac.html) (I recommend the manual install)
+* [Installing SBT on Windows](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Windows.html)
+* [Installing SBT on Linux](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Linux.html)
+ 
+### Apache Cassandra V2.1
+All you should have to do is download and open the tar.
+* [Download Apache Cassandra 2.1.0](http://cassandra.apache.org/download/)
+* Add CASSANDRA_HOME: Many ways to do this. A simple method is to open (or create if you don't have one) ~/.bash_profile and add a Cassandra env to your path $CASSANDRA_HOME/bin
 
+   `export CASSANDRA_HOME=/Users/helena/cassandra  `
+   `PATH=$CASSANDRA_HOME/bin:$JAVA_HOME/bin:$SBT_HOME/bin:$SCALA_HOME/bin$PATH`
+  
+* Start Cassandra 
+
+    `sudo ./apache-cassandra-2.1.0/bin/cassandra`
+
+Follow the instructions to set up the timeseries WeatherCenter schema for Cassandra
+on [/spark-cassandra-timeseries/README.md](/spark-cassandra-timeseries/README.md)
+
+If all went well, you're G2G!
+
+Note: In Production you would use the `NetworkTopologyStrategy` and a mimimum replication factor of 3.
+[NetworkTopologyStrategy](http://www.datastax.com/documentation/cassandra/2.0/cassandra/architecture/architectureDataDistributeReplication_c.html)
+
+**Other Resources**
+* [Installing Cassandra Locally](https://wiki.apache.org/cassandra/GettingStarted)
+* [DataStax Academy - Free video courses on Cassandra!](https://academy.datastax.com/courses)
 ## IDE Hints
 TODO
 
