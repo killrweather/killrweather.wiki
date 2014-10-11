@@ -1,23 +1,17 @@
 # KillrWeather App
 
 ## Language & Build
-KillrWeather is so far only written in [Scala](http://www.scala-lang.org). It uses [SBT](http://www.scala-sbt.org) to build, similar to the [Spark Cassandra Connector](https://github.com/datastax/spark-cassandra-connector), which is used as a primary dependency for easy integration of Spark and Cassandra in a Scala or Java application. 
+KillrWeather is written in [Scala](http://www.scala-lang.org). It uses [SBT](http://www.scala-sbt.org) to build, similar to the [Spark Cassandra Connector](https://github.com/datastax/spark-cassandra-connector), which is used as a primary dependency for easy integration of Spark and Cassandra in a Scala or Java application. 
  
-## Clone the repo and build the code
+## Local Setup
+### Clone the repo and build the code
 Once you have your [development environment setup](Environment-Prerequisites): 
  
     `git clone https://github.com/killrweather/killrweather.git`
     `cd killrweather`
     `sbt compile`
-
-Follow the instructions to set up the timeseries WeatherCenter schema for Cassandra
-on [/spark-cassandra-timeseries/README.md](/spark-cassandra-timeseries/README.md)
-
-If all went well, you're G2G!
-
  
-
-## Data Setup
+### Data Setup
 Start your local Cassandra node. At the command line, cd to the /data directory.
 
     host:data helena$ cqlsh
