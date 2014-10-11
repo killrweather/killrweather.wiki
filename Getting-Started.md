@@ -42,7 +42,8 @@ Start your local Cassandra node. At the command line, cd to the /data directory.
 Sweet!     
    
 If you ever want to clear everything out and start fresh just:
-    cqlsh> drop keyspace isd_weather_data;
+    
+   `cqlsh> drop keyspace isd_weather_data;`
     
 Note: In Production you would use the `NetworkTopologyStrategy` and a mimimum replication factor of 3.
 [NetworkTopologyStrategy](http://www.datastax.com/documentation/cassandra/2.0/cassandra/architecture/architectureDataDistributeReplication_c.html)
