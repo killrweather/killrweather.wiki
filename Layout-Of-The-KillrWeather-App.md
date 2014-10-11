@@ -1,1 +1,0 @@
-# Layout Of The KillrWeather App
