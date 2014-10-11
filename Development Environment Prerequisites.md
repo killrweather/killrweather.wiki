@@ -1,9 +1,24 @@
 # Development Environment
-(TODO:)
-scala - TODO
-sbt
-cassandra
-ide
+## Scala
+### Linux / OSX
+TODO
+### Windows
+TODO
+
+## SBT
+### Linux / OSX
+TODO
+### Windows
+TODO
+
+## Cassandra
+### Linux / OSX
+TODO
+### Windows
+TODO
+
+## IDE Hints
+TODO
 
 ## Data Setup
 Start your local Cassandra node. At the command line, cd to the /data directory.
