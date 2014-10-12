@@ -3,9 +3,9 @@ Once you have your [development environment setup](Environment-Prerequisites):
 
 ### Clone the repo and build the code 
  
-    `git clone https://github.com/killrweather/killrweather.git`
-    `cd killrweather`
-    `sbt compile`
+    git clone https://github.com/killrweather/killrweather.git
+    cd killrweather
+    sbt compile
  
 ### Data Setup
 Start your local Cassandra node. At the command line, cd to the /killrweather/data directory.
