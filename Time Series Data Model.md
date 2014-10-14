@@ -5,6 +5,7 @@ Basic schema for creation of Cassandra keyspace and tables for storing raw weath
 
 ## Table: raw_weather_data
 [The CQL](https://github.com/killrweather/killrweather/blob/master/data/create-timeseries.cql#L31-L47)
+
    CREATE TABLE raw_weather_data (
      weather_station text,    // Composite of Air Force Datsav3 station number and NCDC WBAN number
      year int,                // Year collected
