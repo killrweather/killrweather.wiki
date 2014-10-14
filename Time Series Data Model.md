@@ -2,8 +2,11 @@
 You can find any schema creation scripts [here](https://github.com/killrweather/killrweather/tree/master/data)
 Basic schema for creation of Cassandra keyspace and tables for storing raw weather data from ISD-lite hourly files.
 
+## Full Time Series Schema
+[The CQL](https://github.com/killrweather/killrweather/blob/master/data/create-timeseries.cql)
 
-## Table: raw_weather_data
+## Tables
+### raw_weather_data
 [The CQL](https://github.com/killrweather/killrweather/blob/master/data/create-timeseries.cql#L31-L47)
 
      CREATE TABLE raw_weather_data (
@@ -24,7 +27,7 @@ Basic schema for creation of Cassandra keyspace and tables for storing raw weath
        PRIMARY KEY ((weather_station), year, month, day, hour)
     ) WITH CLUSTERING ORDER BY (year DESC, month DESC, day DESC, hour DESC);
 
-## Table: weather_station
+### weather_station
 Lookup table for weather station by code. For this data file, we combine two fields in the format xxxxxx:yyyyy This is a composite of US Air Force Datsav3 station number and National Climatic Data Center(NCDC) WBAN number. If the number is all 9's (99999) it is not a station tracked by the USAF or NCDC. Since there isn't 100% overlap, we use both numbers for complete coverage. 
 
     CREATE TABLE weather_station (
