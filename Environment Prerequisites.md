@@ -19,6 +19,12 @@ We will be building and running with SBT 0.13.6
 * [Installing SBT on Windows](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Windows.html)
 * [Installing SBT on Linux](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Linux.html)
 
+### Setup of Intellij
+run
+
+    sbt gen-idea
+
+
 Extra: [SBT Docs](http://www.scala-sbt.org/0.13/docs/index.html)
 
 ### Apache Cassandra  
