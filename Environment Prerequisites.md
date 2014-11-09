@@ -10,14 +10,12 @@ Download & Install: [OSX](http://www.java.com/en/download/help/mac_install.xml) 
 ### SBT: Scala Build Tool - Version  0.13.6 
 * [Download](http://www.scala-sbt.org/download.html)  
 * Install: [Manually](http://www.scala-sbt.org/0.13/tutorial/Manual-Installation.html) (recommended) | [Mac](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Mac.html) | [Windows](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Windows.html) | [Linux](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Linux.html)
+* Extra Info: [SBT Docs](http://www.scala-sbt.org/0.13/docs/index.html)
 
 ### Setup of Intellij
 run
 
     sbt gen-idea
-
-
-Extra: [SBT Docs](http://www.scala-sbt.org/0.13/docs/index.html)
 
 ### Apache Cassandra  
 All you should have to do is download Cassandra 2.1.0 and open the tar.
