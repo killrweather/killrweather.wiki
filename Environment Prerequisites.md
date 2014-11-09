@@ -1,16 +1,15 @@
 # Development Environment 
 
 ## Environment Setup
-### Java 
-KillrWeather requires Java 7 or higher. Please at least have the latest version of Java 7.
-* Installing on: [OSX](http://www.java.com/en/download/help/mac_install.xml) | [Linux](http://www.java.com/en/download/help/linux_x64_install.xml) | [Windows](http://www.java.com/en/download/help/windows_manual_download.xml#download)
+### Java - Version 7.latest or higher 
+Download & Install: [OSX](http://www.java.com/en/download/help/mac_install.xml) | [Linux](http://www.java.com/en/download/help/linux_x64_install.xml) | [Windows](http://www.java.com/en/download/help/windows_manual_download.xml#download)
 
 ### Scala - Version 2.10.4
-[Installing Scala](http://www.scala-lang.org/download/install.html)
+[Download & Install Scala](http://www.scala-lang.org/download/install.html)
 
 ### SBT: Scala Build Tool - Version  0.13.6 
 * [Download SBT V0.13.6](http://www.scala-sbt.org/download.html)  
-* Instal: [Manually](http://www.scala-sbt.org/0.13/tutorial/Manual-Installation.html) (recommended) | [Mac](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Mac.html) | [Windows](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Windows.html) | [Linux](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Linux.html)
+* Install: [Manually](http://www.scala-sbt.org/0.13/tutorial/Manual-Installation.html) (recommended) | [Mac](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Mac.html) | [Windows](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Windows.html) | [Linux](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Linux.html)
 
 ### Setup of Intellij
 run
