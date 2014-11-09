@@ -12,11 +12,6 @@ Download & Install: [OSX](http://www.java.com/en/download/help/mac_install.xml) 
 * Install: [Manually](http://www.scala-sbt.org/0.13/tutorial/Manual-Installation.html) (recommended) | [Mac](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Mac.html) | [Windows](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Windows.html) | [Linux](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Linux.html)
 * Extra Info: [SBT Docs](http://www.scala-sbt.org/0.13/docs/index.html)
 
-### Setup Project In Intellij
-Intellij 13 or earlier, run  the following (nothing needed for >= 14)
-
-    sbt gen-idea 
-
 ### Apache Cassandra  - Version 2.1.0 
 * [Download Apache Cassandra 2.1.0](http://cassandra.apache.org/download/) and open the tar.  
 * Start Cassandra 
@@ -25,3 +20,8 @@ Intellij 13 or earlier, run  the following (nothing needed for >= 14)
  
 ### Apache Kafka
 We will be using the Embedded Kafka server from the Spark Cassandra Connector's `embedded` artifact. No setup required, everything is handled in runtime.
+
+### Setup Project In Intellij
+Intellij 13 or earlier, run  the following (nothing needed for >= 14)
+
+    sbt gen-idea
