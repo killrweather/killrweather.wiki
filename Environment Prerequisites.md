@@ -18,12 +18,7 @@ run
     sbt gen-idea
 
 ### Apache Cassandra  - Version 2.1.0 
-* [Download Apache Cassandra 2.1.0](http://cassandra.apache.org/download/) and open the tar.
-* OPTIONAL: Add CASSANDRA_HOME env var. For linux/mac:
-
-   `export CASSANDRA_HOME=~/cassandra  `
-   `PATH=$CASSANDRA_HOME/bin:$JAVA_HOME/bin:$SBT_HOME/bin:$SCALA_HOME/bin$PATH`
-  
+* [Download Apache Cassandra 2.1.0](http://cassandra.apache.org/download/) and open the tar.  
 * Start Cassandra 
 
     `sudo ./apache-cassandra-2.1.0/bin/cassandra`
