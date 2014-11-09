@@ -8,7 +8,7 @@ Download & Install: [OSX](http://www.java.com/en/download/help/mac_install.xml) 
 [Download & Install Scala](http://www.scala-lang.org/download/install.html)
 
 ### SBT: Scala Build Tool - Version  0.13.6 
-* [Download SBT V0.13.6](http://www.scala-sbt.org/download.html)  
+* [Download](http://www.scala-sbt.org/download.html)  
 * Install: [Manually](http://www.scala-sbt.org/0.13/tutorial/Manual-Installation.html) (recommended) | [Mac](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Mac.html) | [Windows](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Windows.html) | [Linux](http://www.scala-sbt.org/0.13/tutorial/Installing-sbt-on-Linux.html)
 
 ### Setup of Intellij
