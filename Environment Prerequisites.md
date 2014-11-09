@@ -13,7 +13,7 @@ Download & Install: [OSX](http://www.java.com/en/download/help/mac_install.xml) 
 * Extra Info: [SBT Docs](http://www.scala-sbt.org/0.13/docs/index.html)
 
 ### Setup Project In Intellij
-* Intellij 13 or earlier, run  the following (nothing needed for >= 14)
+Intellij 13 or earlier, run  the following (nothing needed for >= 14)
 
     sbt gen-idea 
 
