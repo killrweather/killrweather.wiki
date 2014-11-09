@@ -17,12 +17,11 @@ run
 
     sbt gen-idea
 
-### Apache Cassandra  
-All you should have to do is download Cassandra 2.1.0 and open the tar.
-* [Download Apache Cassandra 2.1.0](http://cassandra.apache.org/download/)
-* [OPTIONAL] Add CASSANDRA_HOME: Many ways to do this. A simple method is to open (or create if you don't have one) ~/.bash_profile and add a Cassandra env to your path $CASSANDRA_HOME/bin
+### Apache Cassandra  - Version 2.1.0 
+* [Download Apache Cassandra 2.1.0](http://cassandra.apache.org/download/) and open the tar.
+* OPTIONAL: Add CASSANDRA_HOME env var. For linux/mac:
 
-   `export CASSANDRA_HOME=/Users/helena/cassandra  `
+   `export CASSANDRA_HOME=~/cassandra  `
    `PATH=$CASSANDRA_HOME/bin:$JAVA_HOME/bin:$SBT_HOME/bin:$SCALA_HOME/bin$PATH`
   
 * Start Cassandra 
