@@ -8,7 +8,7 @@ KillrWeather requires Java 7 or higher. Please at least have the latest version 
 * [Installing on Windows](http://www.java.com/en/download/help/windows_manual_download.xml#download)
 
 ### Scala 
-We will use version 2.10.x
+We will use version 2.10.4
 * [Installing Scala](http://www.scala-lang.org/download/install.html)
 
 ### SBT: Scala Build Tool  
