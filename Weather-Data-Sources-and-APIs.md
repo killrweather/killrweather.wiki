@@ -3,6 +3,7 @@ Weather
 * [http://www.ncdc.noaa.gov/data-access](http://www.ncdc.noaa.gov/data-access)
 * [https://www.ncdc.noaa.gov/cdo-web/webservices](https://www.ncdc.noaa.gov/cdo-web/webservices)
 * [http://www.ncdc.noaa.gov/cdo-web/webservices/v2#gettingStarted](http://www.ncdc.noaa.gov/cdo-web/webservices/v2#gettingStarted)
+* [http://openweathermap.org](http://openweathermap.org) - thanks to @IndianAcqua
 
 Climate Change
 * [http://www.globalchange.gov/browse/datasets](http://www.globalchange.gov/browse/datasets)
