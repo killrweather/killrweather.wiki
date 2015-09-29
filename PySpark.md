@@ -30,6 +30,67 @@ t = ks("isd_weather_data")
 stations = t("weather_station")
 ```
 
+You can examine the structure of a dataframe:
+
+```python
+print stations
+```
+
+
 ```python
 us_stations = stations[ stations.country_code == "US"]
 ```
+
+
+
+
+
+# Use select to limit fields
+
+
+```python
+us_limited = us_stations.select("id", "state_code")
+print us_limited
+```
+
+
+```python
+us_limited.groupBy("state_code").count().show()
+```
+
+
+```python
+us_limited.registerTempTable("us_limited")
+```
+
+
+```python
+sql.sql("select * from us_limited where state_code = 'AR'").show()
+```
+
+
+```python
+%matplotlib inline
+```
+
+
+```python
+import pandas
+```
+
+
+```python
+us = us_limited.groupBy("state_code").count().toPandas()
+```
+
+
+```python
+us.plot(kind="bar")
+```
+
+
+```python
+import seaborn
+```
+
+
