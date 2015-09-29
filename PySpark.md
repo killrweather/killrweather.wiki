@@ -1,4 +1,11 @@
-## Helper function to create readers
+### Create a SQL Context
+
+```python
+from pyspark.sql import SQLContext
+sql = SQLContext(sc)
+```
+
+### Helper function to create readers
 
 ```python
 def ks(ks):
