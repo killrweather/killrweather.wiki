@@ -68,6 +68,11 @@ us_limited.registerTempTable("us_limited")
 sql.sql("select * from us_limited where state_code = 'AR'").show()
 ```
 
+To visualize our data, we can use Pandas & matplotlib.  We can optionally use seaborn to make matplotlib look more awesome.
+
+```bash
+pip install pandas matplotlib seaborn
+```
 
 ```python
 %matplotlib inline
@@ -92,5 +97,17 @@ us.plot(kind="bar")
 ```python
 import seaborn
 ```
+
+
+
+```python
+us = us_limited.groupBy("state_code").count().sort("count", ascending=False).limit(10).toPandas()
+```
+
+
+```python
+seaborn.barplot(x="state_code", y="count", data=us)
+```
+
 
 
