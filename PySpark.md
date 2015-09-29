@@ -1,3 +1,12 @@
+### Start PySpark 
+
+You should be able to simply `bin/dse pyspark`.  You can also specify a spark master or specific cassandra host like the following:
+
+```bash
+bin/dse pyspark --master spark://127.0.0.1:7077 --conf spark.cassandra.connection.host=127.0.0.1
+```
+
+
 ### Create a SQL Context
 
 ```python
