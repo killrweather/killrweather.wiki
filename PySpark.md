@@ -5,7 +5,7 @@ from pyspark.sql import SQLContext
 sql = SQLContext(sc)
 ```
 
-### Helper function to create readers
+### Helper function to create readers (easier than specifying the class every time)
 
 ```python
 def ks(ks):
@@ -14,4 +14,13 @@ def ks(ks):
     return reader
 ```
 
+### Load a dataframe for the weather stations using our helper function
 
+```python
+t = ks("isd_weather_data")
+stations = t("weather_station")
+```
+
+```python
+us_stations = stations[ stations.country_code == "US"]
+```
