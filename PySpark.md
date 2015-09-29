@@ -6,6 +6,13 @@ You should be able to simply `bin/dse pyspark`.  You can also specify a spark ma
 bin/dse pyspark --master spark://127.0.0.1:7077 --conf spark.cassandra.connection.host=127.0.0.1
 ```
 
+If you're feeling ambitious, you can have pyspark launch in a Jupyter notebook by setting the following before launching pyspark:
+
+```bash
+export PYSPARK_DRIVER_PYTHON=ipython PYSPARK_DRIVER_PYTHON_OPTS="notebook"
+```
+
+Be aware though, you'll need iPython + Jupyter installed for this to work.  
 
 ### Create a SQL Context
 
