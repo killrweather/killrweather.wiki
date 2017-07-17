@@ -6,5 +6,6 @@ NOTE: Needs to be updated. Please see the [README](https://github.com/killrweath
 ## Setup
 To use this as a tutorial
 
-* [Set up your development environment](1. Environment Setup)
-* [Code and Data Setup](2. Code and Data Setup) 
+
+* [[Set up your development environment|1. Environment Setup]]
+* [[Code and Data Setup|2. Code and Data Setup]]
